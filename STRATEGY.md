@@ -1,4 +1,4 @@
-# STRATEGY.md — v1.13
+# STRATEGY.md — v1.14
 
 Living strategy. Any run may amend it with a version bump, changelog entry, and
 journaled rationale (ENGINE.md §6). The constitution (ENGINE.md) always wins on
@@ -405,6 +405,14 @@ candidate resolved favorably:
      state the invested percentage and say plainly whether the shortfall is
      *chosen* (conditions genuinely unmet) or *drifted into* (bands never
      re-examined). The second is a failure; see LESSONS.md P-5.
+  6. **Dual performance reporting (v1.14, 2026-12-01)** — until the owner
+     explains the three unexplained cash debits (639.39 / 665.85 / 668.43 =
+     1,973.67 RON; journal/2026-11.md 2026-11-28 §2), every weekly and monthly
+     reports since-inception performance **as booked** (the mandate number,
+     debits included — the headline) **and ex-unexplained debits** (diagnostic
+     only). If they are owner withdrawals, restate as booked time-weighted per
+     baseline.md in a new journal entry; if broker charges, drop the ex-debit
+     line and add the charge to §3 "Costs & taxes".
 
 ## 3. Entry & exit discipline
 
@@ -420,6 +428,26 @@ better opportunity may replace the weakest holding. **No mechanical stop-loss**
 — positions are sized to survive volatility and each carries explicit kill
 criteria instead; a price drop without thesis-relevant news is a buying
 question, not a selling trigger.
+
+**Price drift is information (v1.14, 2026-12-01).** If a held or armed name
+moves **≥10% relative to BET within ≤20 sessions with no filing that explains
+it**, the next weekly runs a Romanian-press search plus a bvb.ro filing check
+on it *before* writing anything about it. **No assumption may call such a move
+"flow"** unless that check *found* the flow (buyback, index rebalance, block
+trade, lock-up expiry); absent that, the working reading is "someone knows
+something I have not read yet". For an armed name drifting *away* from its
+band, the band is re-derived on fresh primary data at that weekly, not carried.
+Evidence: A26 (IARV) and A23 (TTS) both broke in opposite directions; ARS ran
+ahead of a +57% 9M print (journal/2026-12.md 2026-12-01 §5; LESSONS M-8). This
+does not mean "follow momentum" — it means "investigate before explaining".
+
+**Fresh-money test for holdings (v1.14).** Every weekly answers, per holding:
+*"Would the engine open this position today, at this price, on the current
+thesis?"* A "no" does not force a sale (losses are non-deductible), but it
+forces a written choice: (a) hold as an explicit option — size, the scenario it
+bets on, and a dated end — or (b) exit. Kill criteria remain the hard floor;
+this test catches the thesis that is impaired without any written criterion
+firing (IARV since Nov 14; LESSONS P-19).
 
 **Costs & taxes (verified 2026-08-02, Law 239/2025 + BT fee annex + live
 previews):**
@@ -796,6 +824,13 @@ v1.0 levels were computed off a stale 36,503.
 
 ## 7. Research agenda for coming weekly runs
 
+**Directive from the 2026-12-01 monthly (v1.14):** the **Dec 5 weekly
+re-derives ARS's band** from the primary 9M report (NP 111.4m, +57%, secondary
+figure) or demotes ARS. The ≤16.50 band has sat 10%+ under the price for ~8
+weeks while earnings rose — a correct "too expensive" or a stale band (P-5);
+only a fresh derivation can say which. Also: apply the fresh-money test (§3) to
+AROBS, TLV and IARV, and the drift rule (§3) to TTS's post-Q3 move.
+
 **Immediate (this week / next), added 2026-09-26:**
 - **PM investiture vote**: confirm the actual day (Sep 29 or Sep 30 —
   ambiguous as of this run) and the outcome — the book's single biggest
@@ -861,6 +896,8 @@ v1.0 levels were computed off a stale 36,503.
   through Q3) — do not reconsider on price drift alone.
 
 ## Changelog
+
+- **v1.14 — 2026-12-01 (fourth monthly retrospective)** — **Core reaffirmed; three narrow amendments.** November: portfolio −1.30% vs BET −4.05% (+2.75pp; first month where selection beat the index, ~+4.5pp on the equity sleeve); since inception −6.49% vs BET −6.77% (+0.28pp as booked, +4.48pp ex the 1,973.67 RON unexplained debits). Ledger: 18 held / 8 broke / 4 unclear (substantive); the category that breaks is "explaining a no-news price move as flow" (2 of 3), while primary-document assumptions held 4 of 4. Amendments: (1) §3 **price drift is information** — ≥10% relative move in ≤20 sessions without a filing ⇒ investigate before explaining; "flow" only if found; armed bands drifting away are re-derived; (2) §3 **fresh-money test** for every holding at every weekly (IARV "impaired" yet held on pre-impairment kill criteria); (3) §2.6 **dual performance reporting** until the debits are explained. Research directive: ARS band re-derivation at the Dec 5 weekly. Not changed: caps, tiers, bands, reserve floor, cash-drag rule, STOP list. ENGINE.md: nothing pending, nothing proposed. Rationale: journal/2026-12.md 2026-12-01.
 
 - **v1.13 — 2026-11-28 (twelfth weekly run)** — Core unchanged; no orders. (1) §5 rewritten for Dec 2–4. (2) **TTS re-banded ≤6.00 → ≤6.30** on a blowout Q3 that refuted the engine's own drought read-across (A64 broke, LESSONS P-17); book corrected to 5.21 on 180m shares. (3) **SNN band cut ≤56 → ≤52** (FV 50–65) although both non-price gates cleared: the FY26 NP budget is 1.18bn (primary) and U1 refurbishment starts ~end-2027. (4) AROBS cap 5,500 → 7,000 usable only via a T-10 leg (P-9: keep one diligenced, uncapped name for the drawdown edge). (5) STOP list adds a further unexplained cash debit. Rationale: journal/2026-11.md 2026-11-28.
 

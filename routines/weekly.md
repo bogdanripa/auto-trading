@@ -34,6 +34,17 @@ Take your time — this run is allowed to be long and thorough. Ultrathink.
      **two consecutive weekly reviews** must be resolved into either an active
      plan with a freshly-derived band or a triggered-watch with explicit
      conditions. It may not simply be paused a third time (LESSONS.md P-5).
+   - **Fresh-money test** (added 2026-12-01, STRATEGY v1.14 §3): one line per
+     holding — "would I open this today, at this price, on this thesis?" A
+     "no" requires a written choice: hold-as-option (size, scenario, dated
+     end) or exit. No rubber-stamp "yes" without a reason.
+   - **Drift check** (added 2026-12-01, STRATEGY v1.14 §3): any held or armed
+     name ≥10% relative to BET within ≤20 sessions without an explaining
+     filing gets a Romanian-press + bvb.ro check before any assumption about
+     it is written; "flow" only if the check found the flow; drifting armed
+     bands are re-derived, not carried.
+   - **Dual reporting** (STRATEGY v1.14 §2.6): since-inception as booked and
+     ex-unexplained debits until the owner explains them.
 5. **Research** (the bulk of the run): work the research agenda in STRATEGY.md.
    Typical content: earnings reports released this week for held/watchlist names
    (read the actual reports on bvb.ro, not just headlines), upcoming week's
