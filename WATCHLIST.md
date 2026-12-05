@@ -32,6 +32,8 @@ _(2026-11-21 weekly update: BET 34,101.01 (−6.77% off ATH), no tier active. **
 
 _(2026-11-28 weekly update: BET 33,708.19 (−7.84% off ATH), no tier active. **TTS Q3 blowout** (Q3 NP 72.3m vs 14.3m; FY26E EBITDA 230–245m) → band ≤6.00 → **≤6.30**, FV 6.5–8.0. **SNN gates met** (both units ≥1,258 MW daily since Nov 15, Transelectrica; dividend line 239.7m ≈0.79/sh, primary) but **band cut to ≤52/54/56, FV 50–65** (FY26 NP budget 1.18bn; U1 refurbishment ~end-2027). AROBS at cap; T-10-only extension ~1,500 at ≤0.72 (cap 7,000). IARV band restated as two scenarios (no-contract 24–30 / contract 46–50). ATB/WINE pass; ONE stays demoted. Detail: journal/2026-11.md 2026-11-28.)_
 
+_(2026-12-05 weekly update: BET 34,453.13 (−5.81% off ATH), no tier active. **ARS band re-derived DOWN** on the primary 9M (NP 111.4m +57%, but Q3 NP flat YoY at 24.7m; cash 2.40/sh, no debt; FV ≈12–16): **≤15.50 base / ≤16.00 T-10 / ≤16.50 T-15**; liquidity measured: 20d median ≈29k RON/day (max ~4,380 per order). **IARV fresh-money NO → held as a dated option** (134 sh, no adds, end = FY26 prelim; armed exit on a filed strike/layoff notice or a 2027 budget showing revenue down without a contract). TTS re-derived under the drift rule, unchanged ≤6.30. **TEL screened, not armed** (headline ~9x P/E overstated by the clawed-back zero-profit surplus; normalized ~12x; indicative interest ≤~85 after a segment-note read). SNP/BRD pass. Detail: journal/2026-12.md 2026-12-05.)_
+
 ## Triggered-watch — re-banded names
 
 ### ONE — One United Properties — ⛔ DEMOTED 2026-09-12: Investor Day gave no ANCPI resolution, kill criterion hit, price-only fallback WITHDRAWN
@@ -693,6 +695,7 @@ _(2026-11-28 weekly update: BET 33,708.19 (−7.84% off ATH), no tier active. **
 - Expected holding: 1–3+ years.
 
 ### IARV — IAR Brașov (satellite, defense) — HELD 134 sh, T2 filled in full (confirmed 2026-09-01)
+- **2026-12-05 fresh-money test: NO → HELD AS A DATED OPTION.** 134 sh, no adds at any price; scenario = an IAR H225M production/assembly or government order commitment, or 2027 KPIs showing stable revenue; **end = FY26 prelim (~late Feb 2027)**. **Armed exit (next daily):** a filed strike/collective-layoff notice (IARV filing or two independent outlets reporting a formal notice), or 2027 KPIs/budget showing revenue down with no contract. Limit sell ≥ max(bid, last×0.97), day. No filing since Nov 16; Nov 16 OGMS postponed KPIs; Dec 17/18 EGMS = governance articles only; union "Dec 16" ultimatum to the Government (Oct 12 press) is a watch date, not a trigger.
 - **2026-11-28 band re-examination:** 29.40, under the 30 floor. The 30–50 band is probability-weighted; its **no-contract scenario is 24–30** (12x × ~2.0 normalized EPS) and the **contract scenario 46–50**. The market is pricing no-contract. Not a valuation sell; kill (b) (no production contract + 2027 revenue down, by the FY prelim) governs. No averaging down. EGM Dec 17/18: Art. 12 AML clean-up, Art. 16 board independence (mildly positive).
 
 > **2026-11-14 re-underwrite (supersedes the FV band and adds kills below):** Q3 2026 (primary, bvb.ro Nov 13): 9M NP 48.30m (+132%), Q3-only ≈16.07m vs ≈12.71m (+26%); billed turnover flat (312.0m vs 310.9m), with an 82.7m WIP/finished-goods build. **Thesis IMPAIRED:** SAFE H225M tranche 1 (12 units, ~€757m via DGA, confirmed Oct 7) is built by Airbus abroad with IAR doing customization only; the production-participation contract is "being negotiated" (GM Rasaliu, Oct 12, bizbrasov.ro/realitatea, secondary), and he did not deny workers' fears of "no real work next year". **FV band 30–50** (no-follow-on 24–30; follow-on signed 46–50). **New kills:** (a) a collective layoff or strike announced → exit at the next run; (b) no IAR H225M production/assembly contract signed by the FY26 preliminary results (~late Feb 2027) AND the 2027 budget/KPIs show revenue down → exit. No averaging down, at any price. Governance: the Nov 16 AGOA (KPIs) and Dec 17 AGEA (GEO 109 board-independence articles) are benign (primary).
@@ -814,6 +817,11 @@ _(2026-11-28 weekly update: BET 33,708.19 (−7.84% off ATH), no tier active. **
   General, Vaiso appointed CFO under OUG 109/2011 — reads routine, not a
   governance event.
 - Expected holding: 1–3 years (theme duration), reviewed each earnings.
+
+## New candidate — screened 2026-12-05 (NOT armed)
+
+### TEL — Transelectrica (grid TSO, state 58.7%) — screened, not armed
+PRIMARY (Q3 package, figures verified): 9M NP 611m vs 183m; 73,303,142 shares; equity 6,578.7m (book ~89.7/sh); cash 1,718m of which only ~88m unrestricted. At 100.40 (Dec 4): P/B ~1.12, headline TTM P/E ~9.3. **Caveat:** ~111m of 9M PBT is the regulated zero-profit segment's surplus (ANRE claws it back via future tariffs); profit-allowed segment PBT 551m (+68%). Normalized NP ~620m → EPS ~8.5 → ~12x. Dividend unreliable (FY25 0.48/sh; FY24 ~3.81; board KPI 50% payout). Liquidity ~480k RON/day median. Edge: #3 (reading the regulated segment split), weak. **Before arming:** read the segment note and ANRE's 2027 tariff decision; indicative interest only at ≤~85 (~10x normalized, ~0.95x book). Re-test at the FY prelim. Assumption A90.
 
 ## New candidate — added 2026-11-14
 
@@ -1235,7 +1243,7 @@ inspection** — recorded plainly, because avoiding them is ENGINE.md §3.5 alph
 | Name | Price (2026-09-18 close, unless noted) | Trigger | Then |
 |---|---|---|---|
 | **TTS** | 6.52/6.96 (2026-09-19 weekend snapshot) | ⬇ **DOWNGRADED — earnings leg REMOVED.** Price-only ~~≤6.00~~ **≤6.30 (re-banded 2026-11-28 on Q3)**. | T1 ~2,500. See drought note below; valuation refresh added 2026-09-12. |
-| **ARS** | 17.40/17.90 (2026-09-19 weekend snapshot) | ⬆ **RE-UNDERWRITTEN 2026-09-05**: normalized-earnings floor ≤16–17x FX-adjusted P/E, full-size at **≤14.5–16.5 RON**. | Half-size tranche (~1,250–1,750) on the multiple floor; full T1 (~2,500–3,000) at ≤16.5. **Moved further from band this week** (the Sep 17-18 rally reversed the prior two weeks' narrowing) — still above both legs; still the only armed non-capped conditional besides TTS. No dedicated fresh-news check this run — priority item for next week. |
+| **ARS** | 18.70/18.85 (2026-12-04 close) — **RE-DERIVED 2026-12-05: base ≤15.50 / T-10 ≤16.00 / T-15 ≤16.50, FV ≈12–16 (supersedes the bands in this row)** | ⬆ **RE-UNDERWRITTEN 2026-09-05**: normalized-earnings floor ≤16–17x FX-adjusted P/E, full-size at **≤14.5–16.5 RON**. | Half-size tranche (~1,250–1,750) on the multiple floor; full T1 (~2,500–3,000) at ≤16.5. **Moved further from band this week** (the Sep 17-18 rally reversed the prior two weeks' narrowing) — still above both legs; still the only armed non-capped conditional besides TTS. No dedicated fresh-news check this run — priority item for next week. |
 | **H2O** | 182.20/185.20 (2026-09-19 weekend snapshot) | ⬇ **NARROWED**: the state ABB **actually launching** at its discount. A drift lower is no longer sufficient. | T1 ~3,000 |
 | **PBK** | 0.1355/0.1425 (2026-09-19 weekend snapshot) | ⚠ **STAYS DEMOTED, pending FY26 confirmation** — Sep 8 investor presentation confirms the Sep 5 reconciliation figures unchanged (NPE 3.93%, coverage ~57%). No fresh check this run. Revisit if Q3/FY26 shows the ex-SAI growth trajectory holding AND NPE stays ≤4%. | — |
 | **BENTO** | — (AeRO, not accessible via BT Trade MCP) | ⚠ **DILIGENCE COMPLETE 2026-09-19, NOT PROMOTED.** See narrative note below — guidance now looks achievable (H1 already 49%/72% of FY26 revenue/profit target) but liquidity (~90-100k RON/day normal days) can't practically support an 8%-cap position, and the previously-cited 3.09-3.4% dividend yield is confirmed stale (zero paid on FY2025 profit). | Watch only; re-check at FY26 close. |
@@ -1325,6 +1333,8 @@ is a discipline-preserving valuation refresh, not new thesis-breaking
 information), but the qualitative picture is more cautious than before —
 TTS is not obviously cheap on the one credible external anchor available,
 and the volume story remains only partially reconciled.
+
+**ARS — re-derived 2026-12-05 on the primary 9M report (supersedes earlier bands).** PRIMARY (Q3 report, bvb.ro Nov 6): 9M revenue 529.7m (+20.7%), operating profit 108.6m (73.9m), financial result 22.2m (interest 13.9m; net FX +4.3m vs −5.3m), **NP 111.4m vs 70.8m**; **Q3 alone NP 24.7m vs 24.7m (flat), operating profit −6%**, civil MRO softer, defence volumes "moderating". 152,277,450 shares; equity 782m (book 5.14); **cash 365.9m (2.40/sh), no debt**; FY26 NP budget 64.0m not revised (9M = 174%); 2025 dividend 0.35 (~54% payout); no buyback; free float ~13.3% (IAROM 71.5%, Evergent 15.1%). TTM EPS 0.91 (20.7x at 18.85); Q3 run-rate 0.65. Normalized 0.70–0.85 → core ex-cash 0.60–0.75 × 16–18x + 2.40 cash = **FV ≈12–16**. **Bands: ≤15.50 base (~2,500), ≤16.00 T-10, ≤16.50 T-15.** **Liquidity: 20d median ≈29,200 RON/day** → max ~4,380 RON per order; patient limits, split across days. Kills: two consecutive YoY operating-profit declines (Q3 is the first; Q4/FY prelim is the test); loss of a major programme; non-arm's-length related-party deal. Edge #2/#3. Detail: journal/2026-12.md 2026-12-05 §5a.
 
 **ARS — re-underwritten 2026-09-05 (a genuine trigger fix, not just a price
 check).** The original "post-H1 reset toward ≤15.5" trigger never fired

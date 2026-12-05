@@ -9,6 +9,9 @@ Take your time — this run is allowed to be long and thorough. Ultrathink.
 
 1. **Orient** (ENGINE.md §4.1) — including re-reading the last 2 weekly entries
    and any outstanding items they left open.
+   **Owner inbox** (added 2026-12-05, LESSONS P-20): read `state/owner-notes.md`;
+   journal any new owner note and append an "ack" line under it. The engine
+   cannot read Telegram replies — this file is the only return channel.
 2. **Account & performance reality**: fresh account state; compute performance
    vs baseline and vs BET / 2×BET since inception and over trailing 4 weeks
    (`state/benchmark.csv`). State plainly whether the engine is ahead or behind

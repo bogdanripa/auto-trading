@@ -1,4 +1,4 @@
-# STRATEGY.md — v1.14
+# STRATEGY.md — v1.15
 
 Living strategy. Any run may amend it with a version bump, changelog entry, and
 journaled rationale (ENGINE.md §6). The constitution (ENGINE.md) always wins on
@@ -547,16 +547,20 @@ previews):**
 - **AQ, TRP, CFH, SFG** — priced far ahead of current earnings; TRP H1 (Aug 5)
   may create a capitulation entry — watch, don't anticipate.
 
-## 5. Week of Dec 2 plan (rewritten weekly — v1.13)
+## 5. Week of Dec 7 plan (rewritten weekly — v1.15)
 
-Authoritative text: journal/2026-11.md 2026-11-28 weekly §6. Summary: BET 33,708.19 (Nov 27, −7.84% off ATH); no tier active. Nov 30 / Dec 1 BVB holidays; trading Dec 2–4.
-- **AROBS**: at the 5,500 cap. **T-10-only extension**: if BET closes ≤32,919 and ask ≤0.72 and no adverse filing → ~1,500 RON at ≤min(0.72, ask); cap 7,000 at cost via this leg only. Now 0.736.
-- **SNN (re-banded)**: both non-price gates met (Transelectrica ≥1,258 MW daily since Nov 15; dividend line 239.7m ≈0.79/sh, primary). FV 55–70 → **50–65**; band **≤52 base / ≤54 T-10 / ≤56 T-15** (U1 refurbishment from ~end-2027, FY26 NP budget 1.18bn). Now 58.2/58.5.
-- **TTS (re-banded)**: Q3 blowout (NP 72.3m vs 14.3m; FY26E EBITDA 230–245m). Band **≤6.30 base, ≤6.60 T-15**; FV 6.5–8.0. Now ~7.48.
-- **TRIP**: ≤1.30 (event leg unchanged). Now 1.384/1.394.
-- **ARS**: ≤16.50 / 16.90 / 17.40. Now 18.3/18.5.
-- **TLV, IARV**: no add. TLV ROBOR-fine watch (A73).
-- **STOP**: junk downgrade; EUR/RON fixing >5.45 or +1.5% in 5 sessions; unverifiable broker state; a 2027 bank-tax *raise* adopted or formally proposed; **a further unexplained cash debit before the owner explains the three on file (~1,974 RON)**.
+Authoritative text: journal/2026-12.md 2026-12-05 weekly §6. Summary: BET 34,453.13 (Dec 4, −5.81% off ATH); no tier active; cash-drag trigger (≥34,748 close with <40% invested) pre-applied — met by existing bands, no new order.
+- **AROBS**: at the 5,500 cap; **T-10-only extension** unchanged (BET close ≤32,919 + ask ≤0.72 + no adverse filing → ~1,500 RON at ≤min(0.72, ask); cap 7,000 via this leg). Now 0.740.
+- **SNN**: ≤52 base / ≤54 T-10 / ≤56 T-15 + unit gate. Now 57.7/58.9.
+- **ARS (re-derived DOWN on the primary 9M; Q3 flat YoY)**: **≤15.50 base / ≤16.00 T-10 / ≤16.50 T-15**, FV ≈12–16; ~2,500 RON; thin book (~29k RON/day median, max ~4,380 per order). Now 18.70/18.85.
+- **TTS**: ≤6.30 base, ≤6.60 T-15 (re-derived, unchanged). Now 8.00/8.10.
+- **TRIP**: ≤1.30. Now 1.366/1.40.
+- **TLV**: no add (cap). **IARV**: fresh-money NO → **held as a dated option** (134 sh, no adds, end = FY26 prelim ~late Feb 2027); **exit rule armed**: a filed strike/collective-layoff notice, or 2027 KPIs/budget showing revenue down with no contract → sell at the next daily (limit ≥ max(bid, last×0.97), day).
+- **STOP**: junk downgrade; EUR/RON fixing >5.45 or +1.5% in 5 sessions; unverifiable broker state; a 2027 bank-tax *raise*; **a fourth unexplained cash debit before the owner explains the three on file**.
+
+## 5-prior. Week of Dec 2 plan (superseded — v1.13, preserved for record)
+
+Authoritative text: journal/2026-11.md 2026-11-28 weekly §6. AROBS T-10 extension; SNN ≤52/54/56; TTS ≤6.30; TRIP ≤1.30; ARS ≤16.50/16.90/17.40. No trigger fired.
 
 ## 5-prior. Week of Nov 23 plan (superseded — v1.12, preserved for record)
 
@@ -824,6 +828,7 @@ v1.0 levels were computed off a stale 36,503.
 
 ## 7. Research agenda for coming weekly runs
 
+**Done 2026-12-05 (v1.15): ARS band re-derived down to ≤15.50; IARV fresh-money NO → dated option.** **Next (Dec 12 weekly):** IAR Dec 16 union date + Dec 17/18 EGMS; 2027 budget draft (bank-tax rate, A62); BET December review; TEL segment-note read before any arming.
 **Directive from the 2026-12-01 monthly (v1.14):** the **Dec 5 weekly
 re-derives ARS's band** from the primary 9M report (NP 111.4m, +57%, secondary
 figure) or demotes ARS. The ≤16.50 band has sat 10%+ under the price for ~8
@@ -897,6 +902,7 @@ AROBS, TLV and IARV, and the drift rule (§3) to TTS's post-Q3 move.
 
 ## Changelog
 
+- **v1.15 — 2026-12-05 (thirteenth weekly)** — §5 rewritten for Dec 7–11. **ARS ladder re-derived down** (≤16.50/16.90/17.40 → **≤15.50/16.00/16.50**) on the primary 9M (NP +57% but Q3 flat YoY; cash 2.40/sh; FV ≈12–16), answering the v1.14 directive: the old band was a correct "too expensive", not stale. **IARV held as a dated option** after the first fresh-money "no" (end = FY26 prelim; armed exit on a filed strike/layoff or a 2027 budget showing revenue down without a contract). TTS band re-derived under the drift rule, unchanged. Process: owner channel found write-only (Telegram webhook, A75 broke) → `state/owner-notes.md` inbox + LESSONS P-20; armed plan lines now carry a measured liquidity figure. No change to caps, tiers, reserve floor or STOP list. Rationale: journal/2026-12.md 2026-12-05.
 - **v1.14 — 2026-12-01 (fourth monthly retrospective)** — **Core reaffirmed; three narrow amendments.** November: portfolio −1.30% vs BET −4.05% (+2.75pp; first month where selection beat the index, ~+4.5pp on the equity sleeve); since inception −6.49% vs BET −6.77% (+0.28pp as booked, +4.48pp ex the 1,973.67 RON unexplained debits). Ledger: 18 held / 8 broke / 4 unclear (substantive); the category that breaks is "explaining a no-news price move as flow" (2 of 3), while primary-document assumptions held 4 of 4. Amendments: (1) §3 **price drift is information** — ≥10% relative move in ≤20 sessions without a filing ⇒ investigate before explaining; "flow" only if found; armed bands drifting away are re-derived; (2) §3 **fresh-money test** for every holding at every weekly (IARV "impaired" yet held on pre-impairment kill criteria); (3) §2.6 **dual performance reporting** until the debits are explained. Research directive: ARS band re-derivation at the Dec 5 weekly. Not changed: caps, tiers, bands, reserve floor, cash-drag rule, STOP list. ENGINE.md: nothing pending, nothing proposed. Rationale: journal/2026-12.md 2026-12-01.
 
 - **v1.13 — 2026-11-28 (twelfth weekly run)** — Core unchanged; no orders. (1) §5 rewritten for Dec 2–4. (2) **TTS re-banded ≤6.00 → ≤6.30** on a blowout Q3 that refuted the engine's own drought read-across (A64 broke, LESSONS P-17); book corrected to 5.21 on 180m shares. (3) **SNN band cut ≤56 → ≤52** (FV 50–65) although both non-price gates cleared: the FY26 NP budget is 1.18bn (primary) and U1 refurbishment starts ~end-2027. (4) AROBS cap 5,500 → 7,000 usable only via a T-10 leg (P-9: keep one diligenced, uncapped name for the drawdown edge). (5) STOP list adds a further unexplained cash debit. Rationale: journal/2026-11.md 2026-11-28.

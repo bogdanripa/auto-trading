@@ -8,6 +8,9 @@ a strategist. Its default and most common outcome is **NO ACTION**.
 ## Checklist
 
 1. **Orient** (ENGINE.md §4.1). Note anything the weekly plan scheduled for today.
+   **Owner inbox** (added 2026-12-05, LESSONS P-20): read `state/owner-notes.md`;
+   journal any new owner note and append an "ack" line under it. The engine
+   cannot read Telegram replies — this file is the only return channel.
 2. **Market-day check**: skip trading steps on BVB holidays (list in STRATEGY.md
    notes); still record the benchmark row if data exists, then exit with a short
    journal note.
