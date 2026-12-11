@@ -308,3 +308,5 @@ criterion approached on any held name. Detail: journal/2026-09.md
 **2026-12-08 (daily run)**: Broker-verified: AROBS 7,139, TLV 224, IARV 134, cash 26,562.45, Sold blocat 0, no new debit, no open orders. Portfolio 43,880.43 (Dec 7 marks), −1.44pp vs BET since inception (+2.76pp ex debits). AROBS CR 73 buyback avg ~0.7426 (A91 held). NO ACTION. Detail: journal/2026-12.md.
 
 **2026-12-10 (daily run)**: Broker-verified: AROBS 7,139, TLV 224, IARV 134, cash 26,562.45, Sold blocat 0, no new debit, no open orders. Portfolio 43,856.67 (Dec 9 marks), −1.85pp vs BET since inception (+2.35pp ex debits). IARV drift −9.67pp (no filing). NO ACTION. Detail: journal/2026-12.md.
+
+**2026-12-11 (daily run)**: Broker-verified: AROBS 7,139, TLV 224, IARV 134 (unchanged), **cash 62.45 (was 26,562.45) — −26,500.00 RON debit with no order behind it**, Sold blocat 0, no open orders. Treated as unexplained (4th debit) → STOP on buys; owner alerted. Portfolio as booked 17,379.07 (Dec 10 marks); ex this debit 43,879.07, −2.03pp vs BET. NO ACTION. Detail: journal/2026-12.md.

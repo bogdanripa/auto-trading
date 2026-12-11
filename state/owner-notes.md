@@ -16,6 +16,11 @@ your notes; it only appends an "ack" line under each one it has read.
    orders behind them. Are they (a) your withdrawals/transfers, (b) a BT
    charge (which one?), or (c) something else? Detail: journal/2026-11.md
    2026-11-28 §2. Until answered: a fourth such debit stops all new buys.
+2. **Fourth debit, 2026-12-10/11: −26,500.00 RON** (cash 26,562.45 → 62.45),
+   no order behind it, holdings unchanged. Was this your withdrawal/transfer?
+   If yes: is the engine's capital now just the three positions + 62.45 RON,
+   and should performance be measured withdrawal-adjusted? Buys are STOPPED
+   until you answer. Detail: journal/2026-12.md 2026-12-11.
 
 ## Owner notes
 
