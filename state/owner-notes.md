@@ -22,6 +22,24 @@ your notes; it only appends an "ack" line under each one it has read.
    and should performance be measured withdrawal-adjusted? Buys are STOPPED
    until you answer. Detail: journal/2026-12.md 2026-12-11.
 
+3. **(2026-12-12) Your BVB RON cash is now overdrawn on availability: −611.90 RON.**
+   A new 674.35 RON block (no order) landed on the 62.45 RON left after #2.
+   BT's fee annex §10: a fee shortfall at month-end is a debt to cover **by
+   the end of the following month (Jan 31)**, by topping up or by selling
+   holdings on your order — else **account access is restricted** (which
+   would blind the engine). Please either top up ~700 RON, or tell the engine
+   what to do. If nothing arrives by the **Jan 2 monthly**, the engine will
+   plan a minimal sale (~700 RON) in the first January trading week.
+   Also: if the engine's capital is now just the three positions (~17.2k),
+   every position breaches the 20%/25% caps (TLV ~47%). The engine will not
+   trim until you confirm the capital base (STRATEGY v1.16 §2.7).
+   **Likely answer to #1 (engine's reading, unconfirmed):** BT's annex charges
+   foreign-market custody monthly (0.02%/yr + VAT on month-end value, withheld
+   from cash). 674.35 ≈ 0.02% × ~33m RON / 12 × 1.21 — about your family
+   aggregate. If that's right, these are aggregate fees debited from this
+   sub-account. Your BT custody invoice would confirm it; a different cash
+   account for them would stop the drain on the engine's cash.
+
 ## Owner notes
 
 _(none yet)_

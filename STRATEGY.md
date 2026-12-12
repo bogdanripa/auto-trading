@@ -1,4 +1,4 @@
-# STRATEGY.md — v1.15
+# STRATEGY.md — v1.16
 
 Living strategy. Any run may amend it with a version bump, changelog entry, and
 journaled rationale (ENGINE.md §6). The constitution (ENGINE.md) always wins on
@@ -414,6 +414,22 @@ candidate resolved favorably:
      baseline.md in a new journal entry; if broker charges, drop the ex-debit
      line and add the charge to §3 "Costs & taxes".
 
+  7. **Capital-base changes (v1.16, 2026-12-12)** — the engine runs a
+     sub-balance of an owner family aggregate, not a ring-fenced account
+     (LESSONS P-21). If an owner transfer/withdrawal or an aggregate-level
+     charge moves the capital base so that rule-6 caps or the reserve floor
+     are breached **without any engine action**, the engine does **not**
+     force-sell to restore compliance on an unconfirmed reading. It (a)
+     alerts the owner, (b) holds, and (c) once the owner confirms the new
+     base, writes a dated cap-compliance plan at the next weekly (largest
+     overweight first, tax- and liquidity-aware, completed within ~4 weeks).
+     Performance is then restated time-weighted per baseline.md. A cash
+     shortfall that becomes a broker debt (fee annex §10: due by the end of
+     the following month, else account access is restricted) is covered by
+     a minimal sale no later than the first trading week of that following
+     month if the owner has not topped up — decided at the weekly/monthly
+     run before it, never improvised in a daily.
+
 ## 3. Entry & exit discipline
 
 **Entry**: only WATCHLIST names with a written thesis; 2–3 tranches per
@@ -547,7 +563,15 @@ previews):**
 - **AQ, TRP, CFH, SFG** — priced far ahead of current earnings; TRP H1 (Aug 5)
   may create a capitulation entry — watch, don't anticipate.
 
-## 5. Week of Dec 7 plan (rewritten weekly — v1.15)
+## 5. Week of Dec 14 plan (rewritten weekly — v1.16)
+
+Authoritative text: journal/2026-12.md 2026-12-12 weekly §6. BET 34,226.48 (Dec 11, −6.43% off ATH); no tier active.
+- **NO BUYS** — STOP (five unexplained cash movements, no owner answer) **and** no cash (Sold numerar 62.45, Sold blocat 674.35, Disponibil −611.90 after the Dec 10/11 −26,500 debit). All buy plans **suspended, not deleted**; bands stay as written: AROBS T-10 ext. ≤0.72; SNN ≤52/54/56 (+ new gate: no SMR/RoPower impairment >~200m announced, else re-derive first); ARS ≤15.50/16.00/16.50; TTS ≤6.30/6.60; TRIP ≤1.30.
+- **IARV exit rule armed** (filed strike/collective-layoff notice, or 2027 KPIs/budget down with no contract → sell all at the next daily, limit ≥ max(bid, last×0.97), day). Dec 15/16 union deadline: a rally without a formal notice is not a trigger.
+- **No cap-driven trims, no overdraft sales** this week (§2.7). Jan 2 monthly pre-commitment: if no owner answer/top-up, plan a minimal sale (≥~700 RON) for the first January trading week.
+- **STOP list adds**: any further cash movement without an order; any broker access/authorization error (account restriction).
+
+## 5-prior. Week of Dec 7 plan (superseded — v1.15, preserved for record)
 
 Authoritative text: journal/2026-12.md 2026-12-05 weekly §6. Summary: BET 34,453.13 (Dec 4, −5.81% off ATH); no tier active; cash-drag trigger (≥34,748 close with <40% invested) pre-applied — met by existing bands, no new order.
 - **AROBS**: at the 5,500 cap; **T-10-only extension** unchanged (BET close ≤32,919 + ask ≤0.72 + no adverse filing → ~1,500 RON at ≤min(0.72, ask); cap 7,000 via this leg). Now 0.740.
@@ -902,6 +926,7 @@ AROBS, TLV and IARV, and the drift rule (§3) to TTS's post-Q3 move.
 
 ## Changelog
 
+- **v1.16 — 2026-12-12 (fourteenth weekly)** — §5 rewritten for Dec 14–18: **no buys** (STOP + no cash after the Dec 10/11 −26,500.00 debit and a new 674.35 RON block → available −611.90); all bands suspended, not deleted. New **§2.7 capital-base changes**: a cap/reserve breach caused by an owner withdrawal or aggregate-level charge is resolved by a dated plan after the owner confirms the base, not by forced selling; a broker debt from fees is covered by a minimal sale by the first trading week of the following month if the owner has not topped up. SNN gains an impairment gate after the Dec 9 NuScale CR. Fee annex read: the recurring ~640–675 RON charges match BT's monthly foreign-custody fee (0.02%/yr + VAT) on a ~33m RON aggregate — document-consistent, unconfirmed (LESSONS P-21, P-18 follow-up). Rationale: journal/2026-12.md 2026-12-12.
 - **v1.15 — 2026-12-05 (thirteenth weekly)** — §5 rewritten for Dec 7–11. **ARS ladder re-derived down** (≤16.50/16.90/17.40 → **≤15.50/16.00/16.50**) on the primary 9M (NP +57% but Q3 flat YoY; cash 2.40/sh; FV ≈12–16), answering the v1.14 directive: the old band was a correct "too expensive", not stale. **IARV held as a dated option** after the first fresh-money "no" (end = FY26 prelim; armed exit on a filed strike/layoff or a 2027 budget showing revenue down without a contract). TTS band re-derived under the drift rule, unchanged. Process: owner channel found write-only (Telegram webhook, A75 broke) → `state/owner-notes.md` inbox + LESSONS P-20; armed plan lines now carry a measured liquidity figure. No change to caps, tiers, reserve floor or STOP list. Rationale: journal/2026-12.md 2026-12-05.
 - **v1.14 — 2026-12-01 (fourth monthly retrospective)** — **Core reaffirmed; three narrow amendments.** November: portfolio −1.30% vs BET −4.05% (+2.75pp; first month where selection beat the index, ~+4.5pp on the equity sleeve); since inception −6.49% vs BET −6.77% (+0.28pp as booked, +4.48pp ex the 1,973.67 RON unexplained debits). Ledger: 18 held / 8 broke / 4 unclear (substantive); the category that breaks is "explaining a no-news price move as flow" (2 of 3), while primary-document assumptions held 4 of 4. Amendments: (1) §3 **price drift is information** — ≥10% relative move in ≤20 sessions without a filing ⇒ investigate before explaining; "flow" only if found; armed bands drifting away are re-derived; (2) §3 **fresh-money test** for every holding at every weekly (IARV "impaired" yet held on pre-impairment kill criteria); (3) §2.6 **dual performance reporting** until the debits are explained. Research directive: ARS band re-derivation at the Dec 5 weekly. Not changed: caps, tiers, bands, reserve floor, cash-drag rule, STOP list. ENGINE.md: nothing pending, nothing proposed. Rationale: journal/2026-12.md 2026-12-01.
 

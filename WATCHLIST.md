@@ -34,6 +34,8 @@ _(2026-11-28 weekly update: BET 33,708.19 (−7.84% off ATH), no tier active. **
 
 _(2026-12-05 weekly update: BET 34,453.13 (−5.81% off ATH), no tier active. **ARS band re-derived DOWN** on the primary 9M (NP 111.4m +57%, but Q3 NP flat YoY at 24.7m; cash 2.40/sh, no debt; FV ≈12–16): **≤15.50 base / ≤16.00 T-10 / ≤16.50 T-15**; liquidity measured: 20d median ≈29k RON/day (max ~4,380 per order). **IARV fresh-money NO → held as a dated option** (134 sh, no adds, end = FY26 prelim; armed exit on a filed strike/layoff notice or a 2027 budget showing revenue down without a contract). TTS re-derived under the drift rule, unchanged ≤6.30. **TEL screened, not armed** (headline ~9x P/E overstated by the clawed-back zero-profit surplus; normalized ~12x; indicative interest ≤~85 after a segment-note read). SNP/BRD pass. Detail: journal/2026-12.md 2026-12-05.)_
 
+_(2026-12-12 weekly update: **ALL BUY PLANS SUSPENDED (not deleted)** — STOP on unexplained cash movements, and no cash: the Dec 10/11 −26,500.00 debit left 62.45 RON; a new 674.35 RON block (no order) puts Disponibil at −611.90. Bands unchanged and kept for re-arming when capital returns: AROBS T-10 ext. ≤0.72, SNN ≤52/54/56 (**new gate**: no SMR/RoPower impairment >~200m announced after the Dec 9 NuScale CR, else re-derive first; Dec 11 confidential auditor report on PM Control Body findings = governance flag), ARS ≤15.50/16.00/16.50 (median now ~22k RON/day), TTS ≤6.30/6.60, TRIP ≤1.30. IARV exit rule armed. BET 34,226.48 (−6.43% off ATH). Detail: journal/2026-12.md 2026-12-12.)_
+
 ## Triggered-watch — re-banded names
 
 ### ONE — One United Properties — ⛔ DEMOTED 2026-09-12: Investor Day gave no ANCPI resolution, kill criterion hit, price-only fallback WITHDRAWN
