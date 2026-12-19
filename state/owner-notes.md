@@ -40,6 +40,12 @@ your notes; it only appends an "ack" line under each one it has read.
    sub-account. Your BT custody invoice would confirm it; a different cash
    account for them would stop the drain on the engine's cash.
 
+4. **(2026-12-19) Short version — two yes/no lines are enough:**
+   - (a) "The −26,500 was my withdrawal: YES/NO." (b) "The ~670 RON monthly charges are my family-account fees: YES/NO."
+   - Plus either a **top-up of ~1,300 RON** (covers the 611.90 RON debt due by Jan 31 + January's ~680 RON charge) or nothing.
+   - **If nothing arrives by the Jan 2 monthly**, the engine will sell **~70 IARV shares (~2,000 RON)** in Jan 4–8 to cover the debt and January's charge. It picks IARV because it's the only holding it wouldn't buy today. TLV and AROBS stay.
+   - Why it matters: at ~670 RON/month the charges eat ~4% of the engine's remaining ~17k book every month. One fix on your side (a top-up, or moving the fee debit to another cash account) stops that.
+
 ## Owner notes
 
 _(none yet)_
