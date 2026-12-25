@@ -46,6 +46,13 @@ your notes; it only appends an "ack" line under each one it has read.
    - **If nothing arrives by the Jan 2 monthly**, the engine will sell **~70 IARV shares (~2,000 RON)** in Jan 4–8 to cover the debt and January's charge. It picks IARV because it's the only holding it wouldn't buy today. TLV and AROBS stay.
    - Why it matters: at ~670 RON/month the charges eat ~4% of the engine's remaining ~17k book every month. One fix on your side (a top-up, or moving the fee debit to another cash account) stops that.
 
+5. **(2026-12-25) The 611.90 RON shortfall has cleared** (cash 0.04, nothing
+   blocked), with no order behind it. The engine cannot see the source. One line
+   is enough: "The 612 RON was mine: YES/NO." This updates #3 and #4: the IARV
+   sale planned for Jan 4–8 was mainly to cover that debt, so the Jan 2 monthly
+   will decide it again. January's ~680 RON charge is still expected, and there
+   is no cash for it. 4(a) and 4(b) are still open.
+
 ## Owner notes
 
 _(none yet)_
