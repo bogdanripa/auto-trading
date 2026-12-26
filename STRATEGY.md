@@ -1,4 +1,4 @@
-# STRATEGY.md — v1.17
+# STRATEGY.md — v1.18
 
 Living strategy. Any run may amend it with a version bump, changelog entry, and
 journaled rationale (ENGINE.md §6). The constitution (ENGINE.md) always wins on
@@ -563,7 +563,15 @@ previews):**
 - **AQ, TRP, CFH, SFG** — priced far ahead of current earnings; TRP H1 (Aug 5)
   may create a capitulation entry — watch, don't anticipate.
 
-## 5. Week of Dec 21–30 plan (rewritten weekly — v1.17)
+## 5. Week of Dec 28 – Jan 8 plan (rewritten weekly — v1.18)
+
+Authoritative text: journal/2026-12.md 2026-12-26 weekly §6. BET 34,913.85 (Dec 23, −4.55% off ATH); no tier active. Sessions: Dec 28–30, Jan 4, 5, 8.
+- **NO BUYS** — no cash (0.04 / 0.00 / 0.04) and the STOP stands. Suspended bands: AROBS T-10 ext. ≤0.72; SNN ≤52/54/56 (+impairment gate); ARS ≤15.50/16.00/16.50; TTS ≤6.30/6.60 (+insider gate); TRIP ≤1.30 (reached Dec 23, unfunded; + fresh filing check, first tranche only before FY26 results).
+- **IARV exit rule armed, unchanged** (announced strike/collective layoff, or 2027 KPIs/budget down with no contract → sell all, limit ≥ max(bid, last×0.97), day). Option ends Feb 26, 2027.
+- **IARV cash sale: the Jan 2 monthly decides.** Weekly recommendation: drop the fixed Jan 4–8 sale; sell a minimal amount only if a new block or negative availability appears.
+- **STOP list**: junk downgrade; EUR/RON >5.45 or +1.5%/5 sessions; any cash movement from 0.04 / 0.00 / 0.04; broker access error; a censure motion passing. (2027 bank-tax raise removed: settled at 4% to 2028.)
+
+## 5-prior. Week of Dec 21–30 plan (superseded — v1.17, preserved for record)
 
 Authoritative text: journal/2026-12.md 2026-12-19 weekly §6. BET 34,973.56 (Dec 18, −4.38% off ATH); no tier active.
 - **NO BUYS** — STOP (unexplained cash movements, owner silent three weeks) **and** no cash (Sold numerar 0.00, Sold blocat 611.90, Disponibil −611.90). Bands suspended, not deleted: AROBS T-10 ext. ≤0.72; SNN ≤52/54/56 (+impairment gate); ARS ≤15.50/16.00/16.50; TTS ≤6.30/6.60 (+ new gate: read any further PDMR filing first; a second insider sale within 3 months → triggered-watch); TRIP ≤1.30.
@@ -859,7 +867,7 @@ v1.0 levels were computed off a stale 36,503.
 
 ## 7. Research agenda for coming weekly runs
 
-**Next (Jan 2 monthly, set 2026-12-19):** confirm/cancel the IARV minimal sale; December on both performance lines; MO text of the Dec 18 fiscal OUG (A62 final); if capital returns, re-test whether sitting out the energy-led rally (SNG/H2O/SNP) is a valuation call or a blind spot. **Done 2026-12-05 (v1.15): ARS band re-derived down to ≤15.50; IARV fresh-money NO → dated option.** **Next (Dec 12 weekly):** IAR Dec 16 union date + Dec 17/18 EGMS; 2027 budget draft (bank-tax rate, A62); BET December review; TEL segment-note read before any arming.
+**Next (Jan 2 monthly, set 2026-12-26):** decide the IARV cash sale and a dated rule for the suspended bands (recommended: hold-only book from Jan 23 if the capital base is still unconfirmed); add a standing "active sector bets vs BET" line to the weekly report; close A1, A47, A81, A86, A106. Energy re-test done: a valuation call, not a blind spot (journal 2026-12-26 §5). **Earlier (set 2026-12-19):** confirm/cancel the IARV minimal sale; December on both performance lines; MO text of the Dec 18 fiscal OUG (A62 final); if capital returns, re-test whether sitting out the energy-led rally (SNG/H2O/SNP) is a valuation call or a blind spot. **Done 2026-12-05 (v1.15): ARS band re-derived down to ≤15.50; IARV fresh-money NO → dated option.** **Next (Dec 12 weekly):** IAR Dec 16 union date + Dec 17/18 EGMS; 2027 budget draft (bank-tax rate, A62); BET December review; TEL segment-note read before any arming.
 **Directive from the 2026-12-01 monthly (v1.14):** the **Dec 5 weekly
 re-derives ARS's band** from the primary 9M report (NP 111.4m, +57%, secondary
 figure) or demotes ARS. The ≤16.50 band has sat 10%+ under the price for ~8
@@ -933,6 +941,7 @@ AROBS, TLV and IARV, and the drift rule (§3) to TTS's post-Q3 move.
 
 ## Changelog
 
+- **v1.18 — 2026-12-26 (sixteenth weekly)** — §5 rewritten for Dec 28 – Jan 8: no buys (no cash + STOP). The fixed Jan 4–8 IARV sale is recommended for replacement by a condition (sell minimally only if a new charge is blocked), because the 611.90 debt it was sized for has cleared; the Jan 2 monthly decides. Energy names re-tested: SNG ~16x and SNP ~20x 2028-type profit at planning prices → not bought; SNP to triggered-watch. TRIP reached ≤1.30 unfunded; filing-check gate added. Bank-tax STOP item removed (OUG 54/2026). No change to caps, tiers, reserve floor. Rationale: journal/2026-12.md 2026-12-26.
 - **v1.17 — 2026-12-19 (fifteenth weekly)** — §5 rewritten for Dec 21–30: still no buys (STOP + no cash). The §2.7 minimal-sale pre-commitment is specified for the Jan 2 monthly to confirm: ~70 IARV sh in Jan 4–8 if the owner neither answers nor tops up (IARV = the only fresh-money NO; zero CGT). AROBS FV 0.85–1.00 re-underwritten with the ZEISS Digital Innovation deal (~€8.8m cash, >€34m revenue; accretive at any positive margin) and its margin kill re-written on an **organic** basis before consolidation. TTS: CEO sold 3m sh at 7.75 (stock −9.8%); band unchanged ≤6.30, new insider-sale gate. SNN U1 licensed to Apr 2028 (A76 held). Bank tax kept at 4% through 2028 (A62 held; TLV kill not hit). No change to caps, tiers, reserve floor. Rationale: journal/2026-12.md 2026-12-19.
 
 - **v1.16 — 2026-12-12 (fourteenth weekly)** — §5 rewritten for Dec 14–18: **no buys** (STOP + no cash after the Dec 10/11 −26,500.00 debit and a new 674.35 RON block → available −611.90); all bands suspended, not deleted. New **§2.7 capital-base changes**: a cap/reserve breach caused by an owner withdrawal or aggregate-level charge is resolved by a dated plan after the owner confirms the base, not by forced selling; a broker debt from fees is covered by a minimal sale by the first trading week of the following month if the owner has not topped up. SNN gains an impairment gate after the Dec 9 NuScale CR. Fee annex read: the recurring ~640–675 RON charges match BT's monthly foreign-custody fee (0.02%/yr + VAT) on a ~33m RON aggregate — document-consistent, unconfirmed (LESSONS P-21, P-18 follow-up). Rationale: journal/2026-12.md 2026-12-12.

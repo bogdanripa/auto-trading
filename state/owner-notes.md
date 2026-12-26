@@ -52,6 +52,9 @@ your notes; it only appends an "ack" line under each one it has read.
    sale planned for Jan 4–8 was mainly to cover that debt, so the Jan 2 monthly
    will decide it again. January's ~680 RON charge is still expected, and there
    is no cash for it. 4(a) and 4(b) are still open.
+   **Update 2026-12-26:** nothing new to answer. The cash is still 0.04. The weekly
+   run recommends **not** selling IARV on Jan 4–8 after all, unless a new charge
+   is blocked; the Jan 2 run makes the final call.
 
 ## Owner notes
 

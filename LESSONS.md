@@ -110,6 +110,9 @@ Cernavodă: the ministry said "mid-October" (Sep 23) → "~Nov 15" (Oct 27). U1 
 ### M-8: on BVB small/mid caps the price has led the filing — a no-news drift is information until proven otherwise (2026-12-01 monthly; journal/2026-12.md)
 Three clear cases in Oct–Nov, in both directions: IARV fell ~17% with "no news" before the engine found the GM's "no real work next year" remarks in Romanian press (A26 broke); TTS drifted 6.84 → 7.5 on "no news" ahead of a +407% Q3 (A23 broke); ARS ran from ~16.5 to 18+ ahead of a +57% 9M print. The one "flow" explanation that held (AROBS Nov 18, A56) had a visible flow (buyback pause). Rule (STRATEGY v1.14 §3): a ≥10% relative move in ≤20 sessions without an explaining filing gets investigated before it is explained; "flow" is a finding, never a default. Not a momentum rule — the band still governs the price paid.
 
+### M-9: not owning a heavy index sector is an active bet — report it as one (2026-12-26 weekly; journal/2026-12.md)
+The engine held no energy producer (SNG, SNP, H2O) while they led BET's December rally. The re-test found the valuation reasoning sound at planning prices (~16–20x 2028-type profit), yet the reports did not carry the zero weight as a standing, measured bet. Avoiding a name on price is a view on that price, and against an index it carries as much tracking risk as buying one. Rule: weekly reports state the largest sector gaps vs BET and what each needs to be right.
+
 ## Process lessons
 
 ### P-21: the engine's capital is a sub-balance of a family aggregate, not a ring-fenced account — rules that assume a stable base need a stated behaviour for when it moves (2026-12-12 weekly; journal/2026-12.md)
