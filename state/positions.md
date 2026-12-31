@@ -328,3 +328,5 @@ criterion approached on any held name. Detail: journal/2026-09.md
 **2026-12-29 (daily run)**: No trades. Broker-verified pre-open: AROBS 7,139, TLV 224, IARV 134 (unchanged); cash 0.04, nothing blocked, no open orders. Portfolio 17,680.92 (Dec 28 marks). IARV exit rule not met. NO ACTION. Detail: journal/2026-12.md.
 
 **2026-12-30 (daily run)**: No trades. Broker-verified pre-open: AROBS 7,139, TLV 224, IARV 134 (unchanged); cash 0.04, nothing blocked, no open orders. Portfolio 17,714.75 (Dec 29 marks). IARV exit rule not met. NO ACTION. Detail: journal/2026-12.md.
+
+**2026-12-31 (daily run, BVB closed)**: No trades. Broker-verified: AROBS 7,139, TLV 224, IARV 134 (unchanged); cash 0.04, nothing blocked, no open orders. Year-end portfolio 17,701.39 (Dec 30 marks). IARV exit rule not met (OGMS materials: auditor only). NO ACTION. Detail: journal/2026-12.md.
