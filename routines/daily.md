@@ -51,6 +51,15 @@ a strategist. Its default and most common outcome is **NO ACTION**.
    has news, a trigger check, or reasoning worth narrating publicly. Skip
    only when nothing changed since the last post at all.
 
+## Short form while the book has no cash (added 2027-01-01, STRATEGY v1.19)
+
+While buys are stopped and available cash is under 700 RON, a daily covers: owner
+inbox, account reality, benchmark row, filings and press for **held** names, the
+IARV exit rule, journal, briefing. Skip watchlist quotes and macro unless a held
+name depends on them; the weekly sweeps those. Everything else, including error
+alerts, is unchanged. A new block or negative availability: alert, and leave the
+sale to the next weekly/monthly (§2.7).
+
 ## Guardrails specific to this run
 
 - Do not open a new position that the weekly run has not already put on the

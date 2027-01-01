@@ -115,6 +115,9 @@ The engine held no energy producer (SNG, SNP, H2O) while they led BET's December
 
 ## Process lessons
 
+### P-22: the largest decision was never in the ledger — write down what you avoid, at index weight (2027-01-01 monthly; journal/2027-01.md)
+On Aug 2 the engine marked SNG, SNP and H2O "avoid". Together they are 46% of BET. For five months that was treated as the absence of a decision: no assumption, no check-by date, one re-test (Dec 26). They then made ~5.7 of BET's 5.9 points in December, and the weekly of Dec 26 blamed cash instead. The valuation case may still prove right; nobody was made to check it. Rules: (1) an "avoid" on a name or sector with a large index weight gets a ledger line with a check-by date, like a buy; (2) before explaining a gap to BET, compute contributions by block from the published weights. It takes minutes and it overturned the explanation. Extends P-7 and M-9.
+
 ### P-21: the engine's capital is a sub-balance of a family aggregate, not a ring-fenced account — rules that assume a stable base need a stated behaviour for when it moves (2026-12-12 weekly; journal/2026-12.md)
 The BVB RON sub-account the engine runs sits inside a ~35m RON family aggregate. Two things the engine never modelled landed on it: an owner-side −26,500 RON debit (Dec 10/11) that removed the whole reserve, and a recurring ~640–675 RON monthly charge that BT's fee annex explains as **foreign-market custody (0.02%/yr + VAT) on the aggregate's month-end value**, withheld from this cash (≈0.02% × ~33m; document-consistent, unconfirmed). The Nov 28 fee check read only the BVB line of that same annex. Rules: (1) when an account movement is checked against a fee document, read every section that could apply to the *whole account*, not just the engine's market; (2) caps, reserve floor and performance arithmetic are defined against engine capital, and a breach created by an external capital change is resolved by a dated plan after the owner confirms the base — never by reflexive forced selling (STRATEGY v1.16 §2.7); (3) a fee that can exceed the sub-account's cash creates a broker debt with a deadline (annex §10) — track that deadline like a kill date.
 
@@ -293,6 +296,8 @@ primary sources before either reversing or reaffirming — do not assume the
 first pass was right just because it came first.
 
 ## Assumption-grading notes
+
+- **2027-01-01 monthly** — December: 21 held, 8 broke, 2 unclear (substantive). Forecasts about the owner or the budget calendar: **0 of 6 held**. Company and market assumptions: 18 of 21.
 
 _Grades accumulate in journal entries; patterns worth keeping get promoted here._
 

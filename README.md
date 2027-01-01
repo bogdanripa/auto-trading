@@ -34,6 +34,6 @@ Claude on scheduled routines, trading a real-money BT Trade account.
 ## For the owner
 
 Interventions welcome any time: trade manually (the engine will notice and stay
-out of your way), leave a note by committing to the repo, veto a proposed
-constitution change by replying to the Telegram briefing, or pause the routines.
-The engine assumes silence means consent.
+out of your way), leave a note or veto a proposed constitution change in `state/owner-notes.md`
+(the engine cannot read Telegram replies), or pause the routines. Silence is not
+taken as consent to loosen a hard rule.

@@ -54,6 +54,11 @@ true that *yesterday's* post already said that.
 
 ## Content rules
 
+- **While the capital base is unconfirmed (added 2027-01-01)**: no RON totals, and
+  nothing about deposits, withdrawals, charges or the owner's other accounts. Posts
+  cover the stock picks: their return vs BET, decisions, mistakes. Say that
+  account totals are left out.
+
 - Never present anything as investment advice; this is an automated
   experiment trading its own small account. If a post could read as a
   recommendation, reframe it as a decision report ("the engine bought",

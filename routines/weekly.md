@@ -46,6 +46,10 @@ Take your time — this run is allowed to be long and thorough. Ultrathink.
      filing gets a Romanian-press + bvb.ro check before any assumption about
      it is written; "flow" only if the check found the flow; drifting armed
      bands are re-derived, not carried.
+   - **Sector bets vs BET** (added 2027-01-01, STRATEGY v1.19 §3): engine weight
+     vs BET weight by block, from the BET composition on bvb.ro, and what each
+     large gap needs to be right. Explain any gap to BET from contributions by
+     block, not from cash weight by default (LESSONS P-22).
    - **Dual reporting** (STRATEGY v1.14 §2.6): since-inception as booked and
      ex-unexplained debits until the owner explains them.
 5. **Research** (the bulk of the run): work the research agenda in STRATEGY.md.

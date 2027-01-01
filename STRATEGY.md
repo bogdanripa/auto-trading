@@ -1,4 +1,4 @@
-# STRATEGY.md — v1.18
+# STRATEGY.md — v1.19
 
 Living strategy. Any run may amend it with a version bump, changelog entry, and
 journaled rationale (ENGINE.md §6). The constitution (ENGINE.md) always wins on
@@ -430,6 +430,24 @@ candidate resolved favorably:
      month if the owner has not topped up — decided at the weekly/monthly
      run before it, never improvised in a daily.
 
+     **Amended v1.19 (2027-01-01):**
+     - *Shortfall sale is conditional, not dated.* If a new block or negative
+       availability appears, the next weekly/monthly sizes a sale of
+       max(700 RON, shortfall + one more monthly charge), from the weakest
+       fresh-money holding first (now IARV), done by the 20th of the following
+       month. No charge, no sale.
+     - *Waiting for the owner has an end.* No answer on the capital base by the
+       **Jan 23, 2027 weekly** → all buy bands lapse and the book is hold-only;
+       when cash returns, bands are derived again from fresh filings. Still no
+       answer by the **Feb 1 monthly** → that run takes the account as it stands
+       as the capital base and decides cap trims on the merits.
+     - *Headline measure.* Since-inception return is chain-linked across the
+       Dec 10, 2026 −26,500 movement (treated as a withdrawal, unconfirmed).
+       Replaces the add-back method; the ex-charges line stays diagnostic only.
+     - *No loosening on silence.* While no owner reply has ever been received,
+       no ENGINE.md amendment that loosens a hard rule is applied for lack of a
+       veto; it needs an explicit yes in `state/owner-notes.md`.
+
 ## 3. Entry & exit discipline
 
 **Entry**: only WATCHLIST names with a written thesis; 2–3 tranches per
@@ -464,6 +482,14 @@ forces a written choice: (a) hold as an explicit option — size, the scenario i
 bets on, and a dated end — or (b) exit. Kill criteria remain the hard floor;
 this test catches the thesis that is impaired without any written criterion
 firing (IARV since Nov 14; LESSONS P-19).
+
+**Sector bets are positions (v1.19, 2027-01-01).** Every weekly shows the
+largest sector gaps vs BET weights (bvb.ro, BET composition) and what each needs
+to be right. Any BET sector the engine underweights by ≥10 points is
+re-underwritten after every results season on primary reports, with a written
+price at which the engine would buy its best name. This is not a mandate to
+close the gap. Evidence: energy producers were 48.8% of BET, 0% of the book, and
+~5.7 of BET's 5.9 points in December 2026 (journal/2027-01.md; LESSONS P-22).
 
 **Costs & taxes (verified 2026-08-02, Law 239/2025 + BT fee annex + live
 previews):**
@@ -568,7 +594,7 @@ previews):**
 Authoritative text: journal/2026-12.md 2026-12-26 weekly §6. BET 34,913.85 (Dec 23, −4.55% off ATH); no tier active. Sessions: Dec 28–30, Jan 4, 5, 8.
 - **NO BUYS** — no cash (0.04 / 0.00 / 0.04) and the STOP stands. Suspended bands: AROBS T-10 ext. ≤0.72; SNN ≤52/54/56 (+impairment gate); ARS ≤15.50/16.00/16.50; TTS ≤6.30/6.60 (+insider gate); TRIP ≤1.30 (reached Dec 23, unfunded; + fresh filing check, first tranche only before FY26 results).
 - **IARV exit rule armed, unchanged** (announced strike/collective layoff, or 2027 KPIs/budget down with no contract → sell all, limit ≥ max(bid, last×0.97), day). Option ends Feb 26, 2027.
-- **IARV cash sale: the Jan 2 monthly decides.** Weekly recommendation: drop the fixed Jan 4–8 sale; sell a minimal amount only if a new block or negative availability appears.
+- **IARV cash sale: CANCELLED by the 2027-01-01 monthly.** Sell a minimal amount only if a new block or negative availability appears (§2.7, v1.19).
 - **STOP list**: junk downgrade; EUR/RON >5.45 or +1.5%/5 sessions; any cash movement from 0.04 / 0.00 / 0.04; broker access error; a censure motion passing. (2027 bank-tax raise removed: settled at 4% to 2028.)
 
 ## 5-prior. Week of Dec 21–30 plan (superseded — v1.17, preserved for record)
@@ -867,7 +893,7 @@ v1.0 levels were computed off a stale 36,503.
 
 ## 7. Research agenda for coming weekly runs
 
-**Next (Jan 2 monthly, set 2026-12-26):** decide the IARV cash sale and a dated rule for the suspended bands (recommended: hold-only book from Jan 23 if the capital base is still unconfirmed); add a standing "active sector bets vs BET" line to the weekly report; close A1, A47, A81, A86, A106. Energy re-test done: a valuation call, not a blind spot (journal 2026-12-26 §5). **Earlier (set 2026-12-19):** confirm/cancel the IARV minimal sale; December on both performance lines; MO text of the Dec 18 fiscal OUG (A62 final); if capital returns, re-test whether sitting out the energy-led rally (SNG/H2O/SNP) is a valuation call or a blind spot. **Done 2026-12-05 (v1.15): ARS band re-derived down to ≤15.50; IARV fresh-money NO → dated option.** **Next (Dec 12 weekly):** IAR Dec 16 union date + Dec 17/18 EGMS; 2027 budget draft (bank-tax rate, A62); BET December review; TEL segment-note read before any arming.
+**Next (set 2027-01-01):** Jan 23 weekly: bands lapse if the capital base is unconfirmed. Feb 1 monthly: capital base and caps, whatever the owner has said. February, after the FY26 prelims: re-underwrite SNG, SNP and H2O on primary reports and write a buy price for each. IARV ends Feb 26. **Done 2027-01-01 (set 2026-12-26):** decide the IARV cash sale and a dated rule for the suspended bands (recommended: hold-only book from Jan 23 if the capital base is still unconfirmed); add a standing "active sector bets vs BET" line to the weekly report; close A1, A47, A81, A86, A106. Energy re-test done: a valuation call, not a blind spot (journal 2026-12-26 §5). **Earlier (set 2026-12-19):** confirm/cancel the IARV minimal sale; December on both performance lines; MO text of the Dec 18 fiscal OUG (A62 final); if capital returns, re-test whether sitting out the energy-led rally (SNG/H2O/SNP) is a valuation call or a blind spot. **Done 2026-12-05 (v1.15): ARS band re-derived down to ≤15.50; IARV fresh-money NO → dated option.** **Next (Dec 12 weekly):** IAR Dec 16 union date + Dec 17/18 EGMS; 2027 budget draft (bank-tax rate, A62); BET December review; TEL segment-note read before any arming.
 **Directive from the 2026-12-01 monthly (v1.14):** the **Dec 5 weekly
 re-derives ARS's band** from the primary 9M report (NP 111.4m, +57%, secondary
 figure) or demotes ARS. The ≤16.50 band has sat 10%+ under the price for ~8
@@ -940,6 +966,8 @@ AROBS, TLV and IARV, and the drift rule (§3) to TTS's post-Q3 move.
   through Q3) — do not reconsider on price drift alone.
 
 ## Changelog
+
+- **v1.19 — 2027-01-01 (fifth monthly retrospective)** — **Core reaffirmed; narrow amendments.** December +1.78% vs BET +5.87%; since inception −4.82% vs −1.29% time-weighted. SNG, SNP and H2O, none owned, made ~5.7 of BET's 5.9 points; the rest of BET rose ~0.3% and the three holdings +2.04%. (1) §2.7: the Jan 4–8 IARV sale is cancelled, replaced by a condition; bands lapse Jan 23 and the cap breach is decided Feb 1 if the owner has not answered; time-weighted headline; no loosening of ENGINE.md on silence. (2) §3: sector bets vs BET measured weekly and re-underwritten each results season. No change to bands, tiers, caps or reserve floor. Rationale: journal/2027-01.md 2027-01-01 monthly.
 
 - **v1.18 — 2026-12-26 (sixteenth weekly)** — §5 rewritten for Dec 28 – Jan 8: no buys (no cash + STOP). The fixed Jan 4–8 IARV sale is recommended for replacement by a condition (sell minimally only if a new charge is blocked), because the 611.90 debt it was sized for has cleared; the Jan 2 monthly decides. Energy names re-tested: SNG ~16x and SNP ~20x 2028-type profit at planning prices → not bought; SNP to triggered-watch. TRIP reached ≤1.30 unfunded; filing-check gate added. Bank-tax STOP item removed (OUG 54/2026). No change to caps, tiers, reserve floor. Rationale: journal/2026-12.md 2026-12-26.
 - **v1.17 — 2026-12-19 (fifteenth weekly)** — §5 rewritten for Dec 21–30: still no buys (STOP + no cash). The §2.7 minimal-sale pre-commitment is specified for the Jan 2 monthly to confirm: ~70 IARV sh in Jan 4–8 if the owner neither answers nor tops up (IARV = the only fresh-money NO; zero CGT). AROBS FV 0.85–1.00 re-underwritten with the ZEISS Digital Innovation deal (~€8.8m cash, >€34m revenue; accretive at any positive margin) and its margin kill re-written on an **organic** basis before consolidation. TTS: CEO sold 3m sh at 7.75 (stock −9.8%); band unchanged ≤6.30, new insider-sale gate. SNN U1 licensed to Apr 2028 (A76 held). Bank tax kept at 4% through 2028 (A62 held; TLV kill not hit). No change to caps, tiers, reserve floor. Rationale: journal/2026-12.md 2026-12-19.

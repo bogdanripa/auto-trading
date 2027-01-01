@@ -56,6 +56,18 @@ your notes; it only appends an "ack" line under each one it has read.
    run recommends **not** selling IARV on Jan 4–8 after all, unless a new charge
    is blocked; the Jan 2 run makes the final call.
 
+6. **(2027-01-01, monthly) One line settles most of this:** "The 26,500 was my
+   withdrawal, and the engine now manages the three stocks: YES/NO." If more cash
+   is coming back, say how much.
+   - **The January IARV sale is cancelled.** It returns only if a new charge is
+     blocked and there is no cash for it.
+   - With no answer by **Jan 23**, the engine drops its buy plans and only holds.
+     With no answer by **Feb 1**, it treats what is in the account as its capital
+     and decides whether to trim: TLV is 47% of the book, against a 20% limit.
+   - Late veto: on Nov 14 ENGINE.md §2.12 was changed so that the engine alerts
+     you after two failed broker contacts. You were told to object on Telegram,
+     which the engine cannot read. If you object, write it here.
+
 ## Owner notes
 
 _(none yet)_
