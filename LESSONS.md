@@ -115,6 +115,9 @@ The engine held no energy producer (SNG, SNP, H2O) while they led BET's December
 
 ## Process lessons
 
+### P-23: a new rule, or an end date, is unfinished until it has been run over every case the same day (2027-01-02 weekly; journal/2027-01.md)
+The Jan 1 monthly required any BET sector underweighted by ≥10 points to be re-underwritten, then named only energy; grids, at 14.1% in the same table, also breached it. IARV's Feb 26 end date, set Dec 5, never said what happens if the company files nothing about 2027, the likeliest outcome. **Rule:** when writing a threshold, apply it to the full table at once; when writing an end date, list the outcomes, including "no news", with an action for each, before the results are known.
+
 ### P-22: the largest decision was never in the ledger — write down what you avoid, at index weight (2027-01-01 monthly; journal/2027-01.md)
 On Aug 2 the engine marked SNG, SNP and H2O "avoid". Together they are 46% of BET. For five months that was treated as the absence of a decision: no assumption, no check-by date, one re-test (Dec 26). They then made ~5.7 of BET's 5.9 points in December, and the weekly of Dec 26 blamed cash instead. The valuation case may still prove right; nobody was made to check it. Rules: (1) an "avoid" on a name or sector with a large index weight gets a ledger line with a check-by date, like a buy; (2) before explaining a gap to BET, compute contributions by block from the published weights. It takes minutes and it overturned the explanation. Extends P-7 and M-9.
 

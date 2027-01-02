@@ -699,6 +699,7 @@ _(2026-12-19 weekly update: **still all buy plans suspended** (STOP + no cash: n
 - Expected holding: 1–3+ years.
 
 ### IARV — IAR Brașov (satellite, defense) — HELD 134 sh, T2 filled in full (confirmed 2026-09-01)
+- **2027-01-02 end-date table (binding, decided at the Feb 27 weekly; FY26 prelim is Feb 26):** production/assembly contract filed → keep, re-underwrite; 2027 budget/KPIs filed with revenue ≥2026 → keep, new end date; revenue lower and no contract → sell all (exit rule, any day); **neither filed → sell all from Mar 1 if price ≥24**; below 24 that weekly decides. Strong FY26 profit or a dividend does not extend it. FY26 profit estimate ~64–75m (EPS 3.4–4.0), dividend ~1.75–2.05 at the 51.45% payout; the 11.1% yield in the press (TradeVille) needs ~115m.
 - **2026-12-05 fresh-money test: NO → HELD AS A DATED OPTION.** 134 sh, no adds at any price; scenario = an IAR H225M production/assembly or government order commitment, or 2027 KPIs showing stable revenue; **end = FY26 prelim (~late Feb 2027)**. **Armed exit (next daily):** a filed strike/collective-layoff notice (IARV filing or two independent outlets reporting a formal notice), or 2027 KPIs/budget showing revenue down with no contract. Limit sell ≥ max(bid, last×0.97), day. No filing since Nov 16; Nov 16 OGMS postponed KPIs; Dec 17/18 EGMS = governance articles only; union "Dec 16" ultimatum to the Government (Oct 12 press) is a watch date, not a trigger.
 - **2026-11-28 band re-examination:** 29.40, under the 30 floor. The 30–50 band is probability-weighted; its **no-contract scenario is 24–30** (12x × ~2.0 normalized EPS) and the **contract scenario 46–50**. The market is pricing no-contract. Not a valuation sell; kill (b) (no production contract + 2027 revenue down, by the FY prelim) governs. No averaging down. EGM Dec 17/18: Art. 12 AML clean-up, Art. 16 board independence (mildly positive).
 
@@ -821,6 +822,13 @@ _(2026-12-19 weekly update: **still all buy plans suspended** (STOP + no cash: n
   General, Vaiso appointed CFO under OUG 109/2011 — reads routine, not a
   governance event.
 - Expected holding: 1–3 years (theme duration), reviewed each earnings.
+
+## New candidate — screened 2027-01-02 (NOT armed)
+
+### EL — Electrica (power distribution and supply) — buy price ≤30, not armed
+- 49.45 (2026-12-30): P/E 15.5, P/B 2.30, yield 0.6%. 9M 2026 profit 801m (−4.6%), EBITDA 1,688m (−2.6%); distribution is 83% of EBITDA and fell 156m (primary).
+- Value 28–35 (1.0–1.2x the ~8.6bn regulated asset base + 1.5–2.0bn supply + 2.5bn subsidies due − 3.1bn net debt); 32–38 on 10–12x trailing profit. Allowed return 6.94%.
+- Re-check on the FY26 results, **Feb 24 2027**. Would change the view: higher allowed return, subsidies collected, distribution costs falling. Any buy needs a full thesis first.
 
 ## New candidate — screened 2026-12-05 (NOT armed)
 
@@ -1250,7 +1258,7 @@ inspection** — recorded plainly, because avoiding them is ENGINE.md §3.5 alph
 |---|---|---|---|
 | **TTS** | 6.52/6.96 (2026-09-19 weekend snapshot) | ⬇ **DOWNGRADED — earnings leg REMOVED.** Price-only ~~≤6.00~~ **≤6.30 (re-banded 2026-11-28 on Q3)**. | T1 ~2,500. See drought note below; valuation refresh added 2026-09-12. **2026-12-19: CEO sold 3m sh @7.75 (Dec 16; 1.67% of shares) → 7.20 (−9.8% Dec 18). Band unchanged; gate: read any further PDMR filing first; a 2nd insider sale within 3 months → triggered-watch pending the Feb 2027 budget.** |
 | **ARS** | 18.70/18.85 (2026-12-04 close) — **RE-DERIVED 2026-12-05: base ≤15.50 / T-10 ≤16.00 / T-15 ≤16.50, FV ≈12–16 (supersedes the bands in this row)** | ⬆ **RE-UNDERWRITTEN 2026-09-05**: normalized-earnings floor ≤16–17x FX-adjusted P/E, full-size at **≤14.5–16.5 RON**. | Half-size tranche (~1,250–1,750) on the multiple floor; full T1 (~2,500–3,000) at ≤16.5. **Moved further from band this week** (the Sep 17-18 rally reversed the prior two weeks' narrowing) — still above both legs; still the only armed non-capped conditional besides TTS. No dedicated fresh-news check this run — priority item for next week. |
-| **SNP** | 1.336 (2026-12-23 close) | **NEW 2026-12-26 — triggered-watch, not armed.** FY26 results (~early Feb 2027, date unverified) or price ≤1.10. | Full re-underwrite first, no order. ~20x 2028-type profit on the company's own planning prices, ~11x if today's oil and refining margins persist (rough). Neptun Deep first gas H1 2027. CEO's mandate ends Apr 16 2027. |
+| **SNP** | 1.336 (2026-12-23 close) | **NEW 2026-12-26 — triggered-watch, not armed.** FY26 results (**Feb 4 2027**, BVB calendar) or price ≤1.10. | Full re-underwrite first, no order. ~20x 2028-type profit on the company's own planning prices, ~11x if today's oil and refining margins persist (rough). Neptun Deep first gas H1 2027. CEO's mandate ends Apr 16 2027. |
 | **H2O** | 182.20/185.20 (2026-09-19 weekend snapshot) | ⬇ **NARROWED**: the state ABB **actually launching** at its discount. A drift lower is no longer sufficient. | T1 ~3,000 |
 | **PBK** | 0.1355/0.1425 (2026-09-19 weekend snapshot) | ⚠ **STAYS DEMOTED, pending FY26 confirmation** — Sep 8 investor presentation confirms the Sep 5 reconciliation figures unchanged (NPE 3.93%, coverage ~57%). No fresh check this run. Revisit if Q3/FY26 shows the ex-SAI growth trajectory holding AND NPE stays ≤4%. | — |
 | **BENTO** | — (AeRO, not accessible via BT Trade MCP) | ⚠ **DILIGENCE COMPLETE 2026-09-19, NOT PROMOTED.** See narrative note below — guidance now looks achievable (H1 already 49%/72% of FY26 revenue/profit target) but liquidity (~90-100k RON/day normal days) can't practically support an 8%-cap position, and the previously-cited 3.09-3.4% dividend yield is confirmed stale (zero paid on FY2025 profit). | Watch only; re-check at FY26 close. |
@@ -1530,7 +1538,7 @@ the issue is price and placement risk, not the asset.
 
 ## Explicitly avoided (re-test quarterly, not daily)
 
-SNP (moved to triggered-watch 2026-12-26), SNG (re-tested 2026-12-26: ~16x 2028-type profit, 9M NP −8.9%), EL/PE
+SNP (moved to triggered-watch 2026-12-26), SNG (re-tested 2026-12-26: ~16x 2028-type profit, 9M NP −8.9%), EL (screened 2027-01-02, buy price ≤30), PE
 (vertical momentum), TGN/TEL (regulated at 21–23x), M (180x 2026E, insider
 selling), AQ/CFH/SFG (priced ahead of earnings), ALR (energy-cost trap;
 CISAF event only), GSH/RORX/UZT/AVIO (broken/untradeable), WINE (controlled
@@ -1858,3 +1866,4 @@ float, dead-money), FP/EVER/LION/INFINITY (funds — outside mandate).
 - **2026-12-01 (fourth monthly retrospective)**: no band changes. Nov 27 books: TTS 7.20/7.66 (≤6.30), SNN 58.2/58.5 (≤52), TRIP 1.384/1.394 (≤1.30), ARS 18.3/18.5 (≤16.50 — **flagged for re-derivation at the Dec 5 weekly**, 10%+ under price ~8 weeks while 9M NP +57%), AROBS 0.736 (T-10 leg ≤0.72). STRATEGY v1.14: drift rule + fresh-money test apply to every armed/held name from the Dec 5 weekly.
 - **2026-12-26 (sixteenth weekly run)**: no band changes; all suspended (no cash). TRIP 1.300 reached its band unfunded, gate added. SNP added as triggered-watch after the energy re-test. ARS FY26 prelim Feb 24 (primary). Closes: ARS 17.95, TTS 7.68, SNN 55.40, TEL 99.20. Detail: journal/2026-12.md 2026-12-26.
 - **2027-01-01 (fifth monthly retrospective)**: no band changes; all still suspended, and they **lapse at the Jan 23 weekly** if the capital base is unconfirmed. TRIP median daily value ~56k RON in December (primary), max order ~8,400 RON. SNG, SNP and H2O to be re-underwritten on the FY26 prelims in February with a written buy price each (STRATEGY v1.19 §3). Detail: journal/2027-01.md.
+- **2027-01-02 (seventeenth weekly run)**: no band changes, all suspended until Jan 23. EL screened (≤30, not armed). IARV end-date table written. TTS 8.06, +9.9 points vs BET in six sessions with no filing or press cause found: unexplained, not chased. Closes: ARS 18.20, SNN 58.00, TRIP 1.324, TEL 99.90, SNP 1.373. Result dates: SNP Feb 4, ARS/EL Feb 24, SNG/IARV Feb 26. Detail: journal/2027-01.md 2027-01-02 weekly.

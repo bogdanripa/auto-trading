@@ -1,4 +1,4 @@
-# STRATEGY.md — v1.19
+# STRATEGY.md — v1.20
 
 Living strategy. Any run may amend it with a version bump, changelog entry, and
 journaled rationale (ENGINE.md §6). The constitution (ENGINE.md) always wins on
@@ -490,6 +490,9 @@ re-underwritten after every results season on primary reports, with a written
 price at which the engine would buy its best name. This is not a mandate to
 close the gap. Evidence: energy producers were 48.8% of BET, 0% of the book, and
 ~5.7 of BET's 5.9 points in December 2026 (journal/2027-01.md; LESSONS P-22).
+**Blocks over the limit (v1.20, 2027-01-02):** energy producers (48.8% of BET) and
+grids/utilities (EL, TGN, TEL, PE: 14.1%). Written buy prices so far: SNP ≤1.10,
+EL ≤30. SNG and H2O: none yet, due after their FY26 results.
 
 **Costs & taxes (verified 2026-08-02, Law 239/2025 + BT fee annex + live
 previews):**
@@ -589,7 +592,16 @@ previews):**
 - **AQ, TRP, CFH, SFG** — priced far ahead of current earnings; TRP H1 (Aug 5)
   may create a capitulation entry — watch, don't anticipate.
 
-## 5. Week of Dec 28 – Jan 8 plan (rewritten weekly — v1.18)
+## 5. Plan for Jan 4 – 15 (rewritten weekly — v1.20)
+
+Authoritative text: journal/2027-01.md 2027-01-02 weekly §5. BET 35,687.94 (Dec 30, −2.4% off ATH); no tier active. Sessions: Jan 4, 5, 8, then Jan 11–15.
+- **NO BUYS** (no cash, STOP in force). Bands suspended and unchanged; they lapse Jan 23 if the capital base is unconfirmed.
+- **IARV exit rule armed, any day** (announced strike/collective layoff, or 2027 KPIs/budget down with no contract → sell all, limit ≥ max(bid, last×0.97), day).
+- **IARV end-date table (Feb 27 weekly)**: contract filed → keep and re-underwrite; 2027 budget/KPIs with revenue ≥2026 → keep with a new end date; **neither filed → sell all from Mar 1 if price ≥24**. FY26 profit and the 2027 dividend do not extend it.
+- **Cash shortfall**: dailies do not sell; the next weekly/monthly sizes it (§2.7).
+- **STOP list**: junk downgrade; EUR/RON >5.45 or +1.5%/5 sessions; any cash movement from 0.04 / 0.00 / 0.04; broker access error; a censure motion passing.
+
+## 5-prior. Week of Dec 28 – Jan 8 plan (superseded — v1.18, preserved for record)
 
 Authoritative text: journal/2026-12.md 2026-12-26 weekly §6. BET 34,913.85 (Dec 23, −4.55% off ATH); no tier active. Sessions: Dec 28–30, Jan 4, 5, 8.
 - **NO BUYS** — no cash (0.04 / 0.00 / 0.04) and the STOP stands. Suspended bands: AROBS T-10 ext. ≤0.72; SNN ≤52/54/56 (+impairment gate); ARS ≤15.50/16.00/16.50; TTS ≤6.30/6.60 (+insider gate); TRIP ≤1.30 (reached Dec 23, unfunded; + fresh filing check, first tranche only before FY26 results).
@@ -893,6 +905,7 @@ v1.0 levels were computed off a stale 36,503.
 
 ## 7. Research agenda for coming weekly runs
 
+**Dates confirmed 2027-01-02 (BVB calendar):** SNP Feb 4 → re-underwrite at the Feb 6 weekly; ARS and EL Feb 24; SNG and IARV Feb 26 → Feb 27 weekly. Not yet listed: TLV, AROBS, SNN, TTS, TRIP, H2O, TEL. Grids (TGN, TEL, PE) also owed a review after FY26 results.
 **Next (set 2027-01-01):** Jan 23 weekly: bands lapse if the capital base is unconfirmed. Feb 1 monthly: capital base and caps, whatever the owner has said. February, after the FY26 prelims: re-underwrite SNG, SNP and H2O on primary reports and write a buy price for each. IARV ends Feb 26. **Done 2027-01-01 (set 2026-12-26):** decide the IARV cash sale and a dated rule for the suspended bands (recommended: hold-only book from Jan 23 if the capital base is still unconfirmed); add a standing "active sector bets vs BET" line to the weekly report; close A1, A47, A81, A86, A106. Energy re-test done: a valuation call, not a blind spot (journal 2026-12-26 §5). **Earlier (set 2026-12-19):** confirm/cancel the IARV minimal sale; December on both performance lines; MO text of the Dec 18 fiscal OUG (A62 final); if capital returns, re-test whether sitting out the energy-led rally (SNG/H2O/SNP) is a valuation call or a blind spot. **Done 2026-12-05 (v1.15): ARS band re-derived down to ≤15.50; IARV fresh-money NO → dated option.** **Next (Dec 12 weekly):** IAR Dec 16 union date + Dec 17/18 EGMS; 2027 budget draft (bank-tax rate, A62); BET December review; TEL segment-note read before any arming.
 **Directive from the 2026-12-01 monthly (v1.14):** the **Dec 5 weekly
 re-derives ARS's band** from the primary 9M report (NP 111.4m, +57%, secondary
@@ -966,6 +979,8 @@ AROBS, TLV and IARV, and the drift rule (§3) to TTS's post-Q3 move.
   through Q3) — do not reconsider on price drift alone.
 
 ## Changelog
+
+- **v1.20 — 2027-01-02 (seventeenth weekly)** — §5 rewritten for Jan 4–15: no buys. IARV's Feb 26 end date gets a decision table written before the results; neither contract nor 2027 budget filed → sell from Mar 1. §3: grids/utilities (14.1% of BET, 0% held) also exceed the 10-point limit; Electrica screened, buy price ≤30 vs 49.45, not armed. Result dates confirmed from BVB's calendar. No change to bands, tiers, caps or reserve floor. Rationale: journal/2027-01.md 2027-01-02 weekly.
 
 - **v1.19 — 2027-01-01 (fifth monthly retrospective)** — **Core reaffirmed; narrow amendments.** December +1.78% vs BET +5.87%; since inception −4.82% vs −1.29% time-weighted. SNG, SNP and H2O, none owned, made ~5.7 of BET's 5.9 points; the rest of BET rose ~0.3% and the three holdings +2.04%. (1) §2.7: the Jan 4–8 IARV sale is cancelled, replaced by a condition; bands lapse Jan 23 and the cap breach is decided Feb 1 if the owner has not answered; time-weighted headline; no loosening of ENGINE.md on silence. (2) §3: sector bets vs BET measured weekly and re-underwritten each results season. No change to bands, tiers, caps or reserve floor. Rationale: journal/2027-01.md 2027-01-01 monthly.
 
